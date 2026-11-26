@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Interactive Field Gallery | Elephant Monitors Assam (EMA)</title>
+  <meta name="description" content="View the interactive photo archives of Elephant Monitors Assam: wild Asian elephant photography, official government advocacy meetings, and team creative profiles.">
+  <link rel="canonical" href="https://elephantmonitorsassam.org/gallery.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Field Gallery | Elephant Monitors Assam">
+  <meta property="og:description" content="Visual archives of elephant herd tracking, government advocacy meetings, and official profile creatives.">
+  <meta property="og:image" content="assets/images/elephant_1083.jpg">
+
+  <link rel="icon" type="image/png" href="assets/images/ema_official_logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- HEADER NAVBAR -->
+  <header class="navbar" id="main-header">
+    <div class="container navbar-container">
+      <a href="index.html" class="logo-brand">
+        <img src="assets/images/ema_official_logo.png" alt="EMA Official Logo" class="logo-img">
+        <div class="brand-text">
+          <span class="brand-title">Elephant Monitors Assam</span>
+          <span class="brand-subtitle">Grassroots Conservation Alliance</span>
+        </div>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="work.html" class="nav-link">Our Work & Advocacy</a></li>
+          <li><a href="team.html" class="nav-link">Our Team</a></li>
+          <li><a href="gallery.html" class="nav-link active">Field Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+          <li class="nav-cta">
+            <a href="contact.html" class="btn btn-primary"><i class="fa-solid fa-triangle-exclamation"></i> Report Conflict</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" id="hamburger-toggle" aria-label="Toggle Navigation Menu">
+        <span class="hamburger-box">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE BANNER HEADER -->
+    <section class="page-banner">
+      <img src="assets/images/elephant_1083.jpg" alt="Gallery Banner" class="page-banner-bg">
+      <div class="page-banner-overlay"></div>
+      <div class="container page-banner-content">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a> <i class="fa-solid fa-chevron-right" style="font-size:0.7rem;"></i> <span>Field Gallery</span>
+        </div>
+        <h1 class="page-banner-title">Interactive Field & Wildlife Gallery</h1>
+        <p class="page-banner-desc">
+          Click any image to view in high resolution with light-box overlay. Filter by category below.
+        </p>
+      </div>
+    </section>
+
+    <!-- FULL GALLERY SECTION -->
+    <section class="section">
+      <div class="container">
+        <div class="gallery-filter-bar">
+          <button class="filter-btn active" data-filter="all" id="filter-all">All Photos (13)</button>
+          <button class="filter-btn" data-filter="elephants" id="filter-elephants">Wildlife & Elephants (3)</button>
+          <button class="filter-btn" data-filter="meetings" id="filter-meetings">Official Advocacy (5)</button>
+          <button class="filter-btn" data-filter="profiles" id="filter-profiles">Team Profiles (5)</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid-container">
+          <!-- Elephant Photos Series -->
+          <div class="gallery-item" data-category="elephants" data-title="Wild Asian Elephant Herd in Assam Forests" data-credit="Photo Credit: Shyamanta Ram Phookun">
+            <img src="assets/images/elephant_1083.jpg" alt="Wild Elephant Herd">
+            <div class="gallery-overlay">
+              <h4 class="gallery-title">Wild Asian Elephant Herd</h4>
+              <span class="gallery-credit">Credit: Shyamanta Ram Phookun</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="elephants" data-title="Assam Wild Elephant In Natural Corridor" data-credit="Photo Credit: Shyamanta Ram Phookun">
+            <img src="assets/images/elephant_1084.jpg" alt="Wild Elephant in Corridor">
+            <div class="gallery-overlay">
+              <h4 class="gallery-title">Assam Elephant Habitat</h4>
+              <span class="gallery-credit">Credit: Shyamanta Ram Phookun</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="elephants" data-title="Frontline Monitoring of Elephant Herds" data-credit="Photo Credit: Shyamanta Ram Phookun">
+            <img src="assets/images/elephant_1429.jpg" alt="Frontline Elephant Monitoring">
+            <div class="gallery-overlay">
+              <h4 class="gallery-title">Frontline Elephant Monitoring</h4>
+              <span class="gallery-credit">Credit: Shyamanta Ram Phookun</span>
+            </div>
+          </div>
+
+          <!-- Official Meetings Series -->
+          <div class="gallery-item" data-category="meetings" data-title="Meeting with Honourable Forest Minister of Assam, Jayanta Malla Baruah (Session 1)" data-credit="EMA Delegation Advocacy">
+            <img src="assets/images/meeting_forest_minister_1.jpg" alt="Meeting with Forest Minister Jayanta Malla Baruah 1">
+            <div class="gallery-overlay">
+              <h4 class="gallery-title">Meeting with Forest Minister 1</h4>
+              <span class="gallery-credit">Durga Case Petitioning</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="meetings" data-title="Meeting with Honourable Forest Minister of Assam, Jayanta Malla Baruah (Session 2)" data-credit="EMA Delegation Advocacy">
+            <img src="assets/images/meeting_forest_minister_2.jpg" alt="Meeting with Forest Minister Jayanta Malla Baruah 2">
+            <div class="gallery-overlay">
+              <h4 class="gallery-title">Meeting with Forest Minister 2</h4>
+              <span class="gallery-credit">Durga Case Petitioning</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="meetings" data-title="Meeting with Honourable Forest Minister of Assam, Jayanta Malla Baruah (Session 3)" data-credit="EMA Delegation Advocacy">
+            <img src="assets/images/meeting_forest_minister_3.jpg" alt="Meeting with Forest Minister Jayanta Malla Baruah 3">
+            <div class="gallery-overlay">
+              <h4 class="gallery-title">Meeting with Forest Minister 3</h4>
+              <span class="gallery-credit">Durga Case Petitioning</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="meetings" data-title="Meeting with Honourable MLA of Khumtai, Mrinal Saikia (Session 1)" data-credit="EMA Delegation Advocacy">
+            <img src="assets/images/meeting_mla_khumtai_1.jpg" alt="Meeting with MLA Khumtai 1">
+            <div class="gallery-overlay">
+              <h4 class="gallery-title">Meeting with MLA Khumtai 1</h4>
+              <span class="gallery-credit">Golaghat Field Interventions</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="meetings" data-title="Meeting with Honourable MLA of Khumtai, Mrinal Saikia (Session 2)" data-credit="EMA Delegation Advocacy">
+            <img src="assets/images/meeting_mla_khumtai_2.jpg" alt="Meeting with MLA Khumtai 2">
+            <div class="gallery-overlay">
+              <h4 class="gallery-title">Meeting with MLA Khumtai 2</h4>
+              <span class="gallery-credit">Golaghat Field Interventions</span>
+            </div>
+          </div>
+
+          <!-- Profile Creatives Series -->
+          <div class="gallery-item" data-category="profiles" data-title="Shyamanta Ram Phookun Profile Creative" data-credit="Credit: Ademar Brand Communication">
+            <img src="assets/images/profile_shyamanta.jpg" alt="Shyamanta Ram Phookun Profile Creative">
+            <div class="gallery-overlay">
+              <h4 class="gallery-title">Shyamanta Ram Phookun</h4>
+              <span class="gallery-credit">Credit: Ademar Brand Communication</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="profiles" data-title="Shaheen Ahmed Profile Creative" data-credit="Credit: Ademar Brand Communication">
+            <img src="assets/images/profile_shaheen.jpg" alt="Shaheen Ahmed Profile Creative">
+            <div class="gallery-overlay">
+              <h4 class="gallery-title">Shaheen Ahmed</h4>
+              <span class="gallery-credit">Credit: Ademar Brand Communication</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="profiles" data-title="Faruk Ali Profile Creative" data-credit="Credit: Ademar Brand Communication">
+            <img src="assets/images/profile_faruk.jpg" alt="Faruk Ali Profile Creative">
+            <div class="gallery-overlay">
+              <h4 class="gallery-title">Faruk Ali</h4>
+              <span class="gallery-credit">Credit: Ademar Brand Communication</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="profiles" data-title="Bedanta Gogoi Profile Creative" data-credit="Credit: Ademar Brand Communication">
+            <img src="assets/images/profile_bedanta.jpg" alt="Bedanta Gogoi Profile Creative">
+            <div class="gallery-overlay">
+              <h4 class="gallery-title">Bedanta Gogoi</h4>
+              <span class="gallery-credit">Credit: Ademar Brand Communication</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="profiles" data-title="Samiran Xopun Profile Creative" data-credit="Credit: Ademar Brand Communication">
+            <img src="assets/images/profile_samiran.jpg" alt="Samiran Xopun Profile Creative">
+            <div class="gallery-overlay">
+              <h4 class="gallery-title">Samiran Xopun</h4>
+              <span class="gallery-credit">Credit: Ademar Brand Communication</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightbox-modal">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close">&times;</button>
+      <img src="" alt="" class="lightbox-img" id="lightbox-img">
+      <div class="lightbox-caption">
+        <h4 id="lightbox-title"></h4>
+        <p id="lightbox-credit"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo-badge">
+            <img src="assets/images/ema_official_logo.png" alt="EMA Official Logo" class="footer-logo-img">
+            <div>
+              <div class="footer-logo-title">Elephant Monitors Assam</div>
+              <div class="footer-logo-subtitle">Grassroots Conservation Alliance</div>
+            </div>
+          </div>
+          <p class="footer-about">
+            Registered grassroots alliance dedicated to protecting Asian elephants, rescuing wildlife, and fostering peaceful human-elephant coexistence in Assam.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Navigation Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About EMA</a></li>
+            <li><a href="work.html">Our Work & Advocacy</a></li>
+            <li><a href="team.html">Leadership & Trustees</a></li>
+            <li><a href="gallery.html">Field Gallery</a></li>
+            <li><a href="contact.html">Contact & Enquiries</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact Details</h4>
+          <ul class="footer-links">
+            <li><i class="fa-solid fa-phone" style="color:var(--clr-accent);"></i> <a href="tel:+918753981221">+91 87539 81221</a></li>
+            <li><i class="fa-solid fa-phone" style="color:var(--clr-accent);"></i> <a href="tel:+919101450746">+91 91014 50746</a></li>
+            <li><i class="fa-solid fa-envelope" style="color:var(--clr-accent);"></i> <a href="mailto:elephantmonitors@gmail.com">elephantmonitors@gmail.com</a></li>
+            <li><i class="fa-solid fa-location-dot" style="color:var(--clr-accent);"></i> MC Road, Guwahati, Assam</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Media Links</h4>
+          <ul class="footer-links">
+            <li><a href="https://assamtribune.com/assam/ailing-elephant-struggles-in-assam-forests-with-20-kg-dead-radio-collar-1610808" target="_blank" rel="noopener">Assam Tribune Article</a></li>
+            <li><a href="https://www.youtube.com/watch?v=tQJdsQmZmMw&t=96s" target="_blank" rel="noopener">YouTube Coverage</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Elephant Monitors Assam (EMA). All Rights Reserved.</p>
+        <div class="credits-block">
+          Website Designed &amp; Developed by <a href="https://webartstudios.in" target="_blank" rel="noopener" style="color:var(--clr-accent);">webartstudios.in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to Top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
